@@ -100,8 +100,6 @@
 
 [人民网英文](http://en.people.cn/)
 
-[有道翻译](javascript:%20void((function()%20{var%20element%20=%20document.createElement('script');element.id%20=%20'outfox_seed_js';element.charset%20=%20'utf-8',element.setAttribute('src',%20'http://fanyi.youdao.com/web2/seed.js?'%20+%20Date.parse(new%20Date()));document.body.appendChild(element);})()))
-
 [听歌识曲](http://www.midomi.com/)
 
 [网易云音乐](http://music.163.com/#/my/m/music/playlist?id=474920301)
