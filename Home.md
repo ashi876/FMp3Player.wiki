@@ -1,7 +1,7 @@
 # 书签菜单
 ====
 
-~~自用~~
+自用
 ----
 
 ### 论坛
@@ -54,7 +54,6 @@
 * [9553游戏](http://www.9553.com/danji/)  
 * [Yahoo! JAPAN](http://www.yahoo.co.jp/)  
 
-
 * [钻地鼠龙族](http://bbs.173lz.com/)  
 * [4399游戏](http://www.4399.com/)  
 * [XVIDEOS.COM](http://www.xvideos.com/)  
@@ -72,5 +71,6 @@
 
 * [日本dav](https://yura.teracloud.jp/dav/.jp/dav/)  
 * [坚果云](https://dav.jianguoyun.com/dav)  
-~~ ishadow有12个免费ss可供切换  http://ss.ishadowx.com/~~
-~~ h6h6有5个免费ss可供切换 http://h6v6.com/~~
+
+~~ ishadow有12个免费ss可供切换  http://ss.ishadowx.com/ ~~
+~~ h6h6有5个免费ss可供切换 http://h6v6.com/ ~~
