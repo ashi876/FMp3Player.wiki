@@ -72,5 +72,5 @@
 * [日本dav](https://yura.teracloud.jp/dav/.jp/dav/)  
 * [坚果云](https://dav.jianguoyun.com/dav)  
 
-~~ ishadow有12个免费ss可供切换  http://ss.ishadowx.com/ ~~
-~~ h6h6有5个免费ss可供切换 http://h6v6.com/ ~~
+* ~~(ishadow有12个免费ss可供切换  http://ss.ishadowx.com/)~~
+* ~~(h6h6有5个免费ss可供切换 http://h6v6.com/)~~
